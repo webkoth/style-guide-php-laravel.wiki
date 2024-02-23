@@ -1,1 +1,2 @@
-Welcome to the style-guide-php-laravel wiki!
+Добро пожаловать в wiki! Здесь Вы найдете много полезного для PHP|Laravel backend разработчика.
+Страницы в процессе разработки.
